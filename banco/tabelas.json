@@ -1,0 +1,161 @@
+{
+  "tabelas": [
+    {
+      "nome": "clientes",
+      "descricao": "Clientes",
+      "campos": [
+        {
+          "nome": "nome",
+          "tipo": "texto",
+          "obrigatorio": true,
+          "unico": false,
+          "opcoes": [],
+          "descricao": ""
+        },
+        {
+          "nome": "cpf",
+          "tipo": "texto",
+          "obrigatorio": false,
+          "unico": false,
+          "opcoes": [],
+          "descricao": ""
+        },
+        {
+          "nome": "telefone",
+          "tipo": "texto",
+          "obrigatorio": false,
+          "unico": false,
+          "opcoes": [],
+          "descricao": ""
+        },
+        {
+          "nome": "email",
+          "tipo": "texto",
+          "obrigatorio": false,
+          "unico": false,
+          "opcoes": [],
+          "descricao": ""
+        },
+        {
+          "nome": "endereco",
+          "tipo": "texto",
+          "obrigatorio": false,
+          "unico": false,
+          "opcoes": [],
+          "descricao": ""
+        },
+        {
+          "nome": "anotacoes",
+          "tipo": "texto",
+          "obrigatorio": false,
+          "unico": false,
+          "opcoes": [],
+          "descricao": ""
+        }
+      ],
+      "unicos": []
+    },
+    {
+      "nome": "processos",
+      "descricao": "Processos",
+      "campos": [
+        {
+          "nome": "numero",
+          "tipo": "texto",
+          "obrigatorio": true,
+          "unico": true,
+          "opcoes": [],
+          "descricao": ""
+        },
+        {
+          "nome": "cliente",
+          "tipo": "texto",
+          "obrigatorio": false,
+          "unico": false,
+          "opcoes": [],
+          "descricao": ""
+        },
+        {
+          "nome": "vara",
+          "tipo": "texto",
+          "obrigatorio": false,
+          "unico": false,
+          "opcoes": [],
+          "descricao": ""
+        },
+        {
+          "nome": "assunto",
+          "tipo": "texto",
+          "obrigatorio": false,
+          "unico": false,
+          "opcoes": [],
+          "descricao": ""
+        },
+        {
+          "nome": "situacao",
+          "tipo": "texto",
+          "obrigatorio": false,
+          "unico": false,
+          "opcoes": [],
+          "descricao": ""
+        },
+        {
+          "nome": "proximo_prazo",
+          "tipo": "data",
+          "obrigatorio": false,
+          "unico": false,
+          "opcoes": [],
+          "descricao": ""
+        },
+        {
+          "nome": "anotacoes",
+          "tipo": "texto",
+          "obrigatorio": false,
+          "unico": false,
+          "opcoes": [],
+          "descricao": ""
+        }
+      ],
+      "unicos": []
+    },
+    {
+      "nome": "prazos",
+      "descricao": "Prazos",
+      "campos": [
+        {
+          "nome": "processo",
+          "tipo": "texto",
+          "obrigatorio": false,
+          "unico": false,
+          "opcoes": [],
+          "descricao": ""
+        },
+        {
+          "nome": "oque",
+          "tipo": "texto",
+          "obrigatorio": true,
+          "unico": false,
+          "opcoes": [],
+          "descricao": ""
+        },
+        {
+          "nome": "data_limite",
+          "tipo": "data",
+          "obrigatorio": true,
+          "unico": false,
+          "opcoes": [],
+          "descricao": ""
+        },
+        {
+          "nome": "feito",
+          "tipo": "sim_nao",
+          "obrigatorio": false,
+          "unico": false,
+          "opcoes": [],
+          "descricao": ""
+        }
+      ],
+      "unicos": []
+    }
+  ]
+}

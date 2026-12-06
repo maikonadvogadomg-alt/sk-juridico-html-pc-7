@@ -1,0 +1,210 @@
+{
+  "titulo": "sk-juridico-html-pc (7)",
+  "arquivo": "index.html",
+  "itens": [
+    {
+      "path": "app/ferramentas/ai-studio/ferramentas/dividir-juntar.html",
+      "nome": "Mesa: Divisor-22.html + Juntador-2.html",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "✍️"
+    },
+    {
+      "path": "app/ferramentas/ai-studio/ferramentas/imagem.html",
+      "nome": "Mesa: Medidor-de-Imagem.html + Preparador-pprinfs.html + Conversor-1.html",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "💬"
+    },
+    {
+      "path": "app/ferramentas/ai-studio/ferramentas/markdown.html",
+      "nome": "Visualizador de Markdown",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "📑"
+    },
+    {
+      "path": "app/ferramentas/ai-studio/index.html",
+      "nome": "AI Studio PC",
+      "desc": "",
+      "on": false,
+      "icone": "app/ferramentas/ai-studio/icons/icon-192.png",
+      "emoji": "💻"
+    },
+    {
+      "path": "app/ferramentas/banco-neon.html",
+      "nome": "Banco de Dados (Neon)",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "🌟"
+    },
+    {
+      "path": "app/ferramentas/calculadora-sentenca.html",
+      "nome": "Calculadora de Sentença — Modelo Geral (v25/11-A)",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "🧮"
+    },
+    {
+      "path": "app/ferramentas/colador.html",
+      "nome": "Colador de Links",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "🏢"
+    },
+    {
+      "path": "app/ferramentas/comunicacoes.html",
+      "nome": "Comunicações Processuais",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "🛡️"
+    },
+    {
+      "path": "app/ferramentas/conversor-indices.html",
+      "nome": "Conversor de Índices",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "💬"
+    },
+    {
+      "path": "app/ferramentas/datajud.html",
+      "nome": "Processos e Jurisprudência (CNJ)",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "⚖️"
+    },
+    {
+      "path": "app/ferramentas/extrator-regras.html",
+      "nome": "Extrator de Regras",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "🌟"
+    },
+    {
+      "path": "app/ferramentas/extrator.html",
+      "nome": "Extrator de Sites",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "⚡"
+    },
+    {
+      "path": "app/ferramentas/gerenciador-chaves.html",
+      "nome": "Gerenciador de Chaves",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "💡"
+    },
+    {
+      "path": "app/ferramentas/juntador.html",
+      "nome": "Juntador de Arquivos",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "📄"
+    },
+    {
+      "path": "app/ferramentas/limpador.html",
+      "nome": "Limpador de Processos",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "⚖️"
+    },
+    {
+      "path": "app/ferramentas/montador-simples.html",
+      "nome": "Montador Simples (v25/11-B)",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "✨"
+    },
+    {
+      "path": "app/ferramentas/montador.html",
+      "nome": "Montador Universal",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "💾"
+    },
+    {
+      "path": "app/ferramentas/organizador.html",
+      "nome": "Organizador de Documentos",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "📄"
+    },
+    {
+      "path": "app/ferramentas/perito.html",
+      "nome": "Perito de Metadados",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "🏛️"
+    },
+    {
+      "path": "app/ferramentas/testar-ia.html",
+      "nome": "Testar chave de IA",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "🤖"
+    },
+    {
+      "path": "app/ferramentas/transcrever.html",
+      "nome": "Transcrever Áudio",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "🎤"
+    },
+    {
+      "path": "app/ferramentas/verificador-citacoes.html",
+      "nome": "Verificador de Citações",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "⚡"
+    },
+    {
+      "path": "app/ferramentas/versao-netlify.html",
+      "nome": "Minha versão no Netlify",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "🌟"
+    },
+    {
+      "path": "app/index.html",
+      "nome": "SK Jurídico HTML",
+      "desc": "",
+      "on": true,
+      "icone": "app/icons/icon.svg",
+      "emoji": "🔑"
+    },
+    {
+      "path": "electron/navegador.html",
+      "nome": "🌐 Navegador — Mini SK",
+      "desc": "",
+      "on": false,
+      "icone": "",
+      "emoji": "✨"
+    }
+  ],
+  "sub": "",
+  "logo": "",
+  "tema": "dourado",
+  "links": []
+}
